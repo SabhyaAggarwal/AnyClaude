@@ -23,7 +23,6 @@
 [![Forks][forks-shield]][forks-url]
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
-[![MIT License][license-shield]][license-url]
 
 <!-- PROJECT LOGO -->
 <br />
@@ -158,6 +157,4 @@ Project Link: [https://github.com/SabhyaAggarwal/AnyClaude](https://github.com/S
 [stars-url]: https://github.com/SabhyaAggarwal/AnyClaude/stargazers
 [issues-shield]: https://img.shields.io/github/issues/SabhyaAggarwal/AnyClaude.svg?style=for-the-badge
 [issues-url]: https://github.com/SabhyaAggarwal/AnyClaude/issues
-[license-shield]: https://img.shields.io/github/license/SabhyaAggarwal/AnyClaude.svg?style=for-the-badge
-[license-url]: https://github.com/SabhyaAggarwal/AnyClaude/blob/main/LICENSE.txt
 [product-screenshot]: images/screenshot.png
