@@ -71,6 +71,8 @@
 
 ## About The Project
 
+![anyclaude demo: installing and configuring OpenRouter](images/demo.gif)
+
 It allows you to choose OpenRouter or any custom AI provider, select your own AI model, and input your API key. It will automatically configure it for you depending on the options you select.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
