@@ -159,5 +159,5 @@ Project Link: [https://github.com/SabhyaAggarwal/AnyClaude](https://github.com/S
 [issues-shield]: https://img.shields.io/github/issues/SabhyaAggarwal/AnyClaude.svg?style=for-the-badge
 [issues-url]: https://github.com/SabhyaAggarwal/AnyClaude/issues
 [license-shield]: https://img.shields.io/github/license/SabhyaAggarwal/AnyClaude.svg?style=for-the-badge
-[license-url]: https://github.com/SabhyaAggarwal/AnyClaude/blob/master/LICENSE.txt
+[license-url]: https://github.com/SabhyaAggarwal/AnyClaude/blob/main/LICENSE.txt
 [product-screenshot]: images/screenshot.png
