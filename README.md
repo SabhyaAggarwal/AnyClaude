@@ -150,14 +150,14 @@ Project Link: [https://github.com/SabhyaAggarwal/AnyClaude](https://github.com/S
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-[contributors-shield]: https://img.shields.io/github/contributors/SabhyaAggarwal/AnyClaude.svg
+[contributors-shield]: https://img.shields.io/github/contributors/SabhyaAggarwal/AnyClaude.svg?style=for-the-badge
 [contributors-url]: https://github.com/SabhyaAggarwal/AnyClaude/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/SabhyaAggarwal/AnyClaude.svg
+[forks-shield]: https://img.shields.io/github/forks/SabhyaAggarwal/AnyClaude.svg?style=for-the-badge
 [forks-url]: https://github.com/SabhyaAggarwal/AnyClaude/network/members
-[stars-shield]: https://img.shields.io/github/stars/SabhyaAggarwal/AnyClaude.svg
+[stars-shield]: https://img.shields.io/github/stars/SabhyaAggarwal/AnyClaude.svg?style=for-the-badge
 [stars-url]: https://github.com/SabhyaAggarwal/AnyClaude/stargazers
-[issues-shield]: https://img.shields.io/github/issues/SabhyaAggarwal/AnyClaude.svg
+[issues-shield]: https://img.shields.io/github/issues/SabhyaAggarwal/AnyClaude.svg?style=for-the-badge
 [issues-url]: https://github.com/SabhyaAggarwal/AnyClaude/issues
-[license-shield]: https://img.shields.io/github/license/SabhyaAggarwal/AnyClaude.svg
+[license-shield]: https://img.shields.io/github/license/SabhyaAggarwal/AnyClaude.svg?style=for-the-badge
 [license-url]: https://github.com/SabhyaAggarwal/AnyClaude/blob/main/LICENSE.txt
 [product-screenshot]: images/screenshot.png
