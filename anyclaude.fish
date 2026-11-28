@@ -1,5 +1,12 @@
 #!/usr/bin/env fish
 
+# Runs when the user presses Ctrl+C at any question
+function cancelled
+    echo
+    echo "Cancelled. Nothing was changed."
+    exit 130
+end
+
 # Question 1: where should the settings apply?
 echo "Where should these settings apply?"
 echo "  1) Everywhere (global)"
@@ -8,6 +15,7 @@ echo "  3) Only this terminal session"
 
 while true
     read -n 1 -P "Choose 1, 2 or 3: " scope_choice
+    or cancelled
     echo
     switch $scope_choice
         case 1
@@ -32,6 +40,7 @@ echo "  2) Anthropic Messages compatible base URL"
 
 while true
     read -n 1 -P "Choose 1 or 2: " choice
+    or cancelled
     echo
     switch $choice
         case 1
@@ -50,6 +59,7 @@ end
 if test "$provider" = custom
     while true
         read -P "Base URL: " base_url
+        or cancelled
         if string match -q 'http*' -- $base_url
             break
         end
@@ -60,6 +70,7 @@ end
 # Question 4: API key (hidden while typing)
 while true
     read -s -P "API key: " api_key
+    or cancelled
     echo
     if test -n "$api_key"
         break
@@ -70,6 +81,7 @@ end
 # Question 5: model ID
 while true
     read -P "Model ID: " model
+    or cancelled
     if test -n "$model"
         break
     end
